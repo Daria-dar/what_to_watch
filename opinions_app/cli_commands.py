@@ -15,3 +15,4 @@ def load_opinions_command():
             db.session.commit()
             counter += 1
     click.echo(f'Загружено мнений: {counter}')
+    
